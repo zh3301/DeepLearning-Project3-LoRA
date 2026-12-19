@@ -1,0 +1,4 @@
+method,rank,train_size,seeds,mean_test_accuracy_percent,sample_std_accuracy_percent
+full,0,5000,"42,43",81.30000000000001,1.2020815280171329
+head,0,5000,"42,43",72.45,0.42426406871192446
+lora,8,5000,"42,43",89.475,0.5303300858899106
